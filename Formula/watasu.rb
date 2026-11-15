@@ -1,25 +1,25 @@
 class Watasu < Formula
   desc "Command-line interface for Watasu"
   homepage "https://github.com/watasuio/watasu-cli"
-  version "0.1.20"
+  version "0.1.22"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.20/watasu_0.1.20_darwin_arm64.tar.gz"
-      sha256 "68c1d21e3f0f8bd51f82f683d57e3b63ed5e3c16d620059ec5dd9e0dec4be22b"
+      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.22/watasu_0.1.22_darwin_arm64.tar.gz"
+      sha256 "6adeab04ea2df853f426767b273a09da72e8aa4ef3c4e541280fd15882640adf"
     else
-      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.20/watasu_0.1.20_darwin_amd64.tar.gz"
-      sha256 "a48736adf434bde03c27eeaf52bd72deff410c6d5a092039662a6f1ac64e6a7c"
+      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.22/watasu_0.1.22_darwin_amd64.tar.gz"
+      sha256 "4fa2969d778f435b02a3c2da8f3ec58d9fdbe1dd0c4f1562b35bcf93b77e463a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.20/watasu_0.1.20_linux_arm64.tar.gz"
-      sha256 "30e569249488c5d506336fc6958ac417400da37b54eab7a02c61792fc1b5f335"
+      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.22/watasu_0.1.22_linux_arm64.tar.gz"
+      sha256 "a8177aade96d2ad76f5ad35c6e35b68c2e2da044df26e34d95cd2e05a3688ca1"
     else
-      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.20/watasu_0.1.20_linux_amd64.tar.gz"
-      sha256 "e36f2bc64b6b38961b97ffd090a11c5a910911ea662088183c558be245d2df25"
+      url "https://github.com/watasuio/watasu-cli/releases/download/v0.1.22/watasu_0.1.22_linux_amd64.tar.gz"
+      sha256 "42b76216d9d954aede609a75c16a49128b657106195f6311a95ca79e31740294"
     end
   end
 
